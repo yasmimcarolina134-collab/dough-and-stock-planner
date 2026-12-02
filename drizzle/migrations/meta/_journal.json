@@ -36,6 +36,13 @@
       "when": 1795001860708,
       "tag": "0004_secure_inventory",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796217278796,
+      "tag": "0005_restrict_categories_read",
+      "breakpoints": true
     }
   ]
 }
