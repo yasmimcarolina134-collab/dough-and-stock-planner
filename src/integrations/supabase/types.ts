@@ -23,6 +23,7 @@ export type Database = {
           name: string
           opening_balance: number
         }
+        ComputedFields: never
         Insert: {
           account?: string
           agency?: string
@@ -57,6 +58,7 @@ export type Database = {
           product_id: string
           quantity: number
         }
+        ComputedFields: never
         Insert: {
           company_id?: string
           component_id: string
@@ -105,6 +107,7 @@ export type Database = {
           opening_amount: number
           responsible: string
         }
+        ComputedFields: never
         Insert: {
           closed_at?: string | null
           closing_amount?: number | null
@@ -139,6 +142,7 @@ export type Database = {
           name: string
           type: string
         }
+        ComputedFields: never
         Insert: {
           id: string
           name: string
@@ -159,6 +163,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           address?: string
           cnpj?: string | null
@@ -181,6 +186,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           company_id?: string
           id?: string
@@ -213,6 +219,7 @@ export type Database = {
           name: string
           phone: string
         }
+        ComputedFields: never
         Insert: {
           address?: string
           code?: never
@@ -253,6 +260,7 @@ export type Database = {
           product_id: string
           quantity: number
         }
+        ComputedFields: never
         Insert: {
           company_id?: string
           due_date?: string
@@ -299,6 +307,7 @@ export type Database = {
           phone: string
           work_hours: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           benefits?: string
@@ -357,6 +366,7 @@ export type Database = {
           supplier_id: string | null
           type: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           bank_id?: string | null
@@ -445,6 +455,7 @@ export type Database = {
           type: string
           xml_reference: string
         }
+        ComputedFields: never
         Insert: {
           access_key?: string | null
           amount?: number
@@ -489,6 +500,7 @@ export type Database = {
           record_id: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           after_data?: Json | null
@@ -531,6 +543,7 @@ export type Database = {
           start_at: string
           type: string
         }
+        ComputedFields: never
         Insert: {
           company_id?: string
           employee_id: string
@@ -576,6 +589,7 @@ export type Database = {
           quantity: number
           warehouse_id: string
         }
+        ComputedFields: never
         Insert: {
           code: string
           company_id?: string
@@ -629,6 +643,7 @@ export type Database = {
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           company_id?: string
           created_at?: string
@@ -679,6 +694,7 @@ export type Database = {
           supplier_id: string | null
           type: string
         }
+        ComputedFields: never
         Insert: {
           company_id?: string
           due_date?: string
@@ -735,6 +751,7 @@ export type Database = {
           product_id: string
           quantity: number
         }
+        ComputedFields: never
         Insert: {
           company_id?: string
           id?: string
@@ -797,6 +814,7 @@ export type Database = {
           type: string
           unit: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           batch?: number
@@ -881,6 +899,7 @@ export type Database = {
           status: string
           supplier_id: string | null
         }
+        ComputedFields: never
         Insert: {
           company_id?: string
           due_date?: string
@@ -941,6 +960,7 @@ export type Database = {
           quantity: number
           sale_id: string
         }
+        ComputedFields: never
         Insert: {
           company_id?: string
           cost?: number
@@ -999,6 +1019,7 @@ export type Database = {
           total: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           code?: never
           company_id?: string
@@ -1060,6 +1081,7 @@ export type Database = {
           phone: string
           trade_name: string
         }
+        ComputedFields: never
         Insert: {
           address?: string
           cnpj?: string | null
@@ -1103,6 +1125,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           company_id: string
           id?: string
@@ -1132,6 +1155,7 @@ export type Database = {
           location: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           company_id?: string
           id?: string
@@ -1167,7 +1191,7 @@ export type Database = {
         Args: { responsible: string; sale_id: string }
         Returns: undefined
       }
-      current_company: { Args: never; Returns: string }
+      current_company: { Args: Record<PropertyKey, never>; Returns: string }
       ensure_company: { Args: { company_name?: string }; Returns: string }
       erp_allowed: {
         Args: { module: string; operation?: string; tenant?: string }
